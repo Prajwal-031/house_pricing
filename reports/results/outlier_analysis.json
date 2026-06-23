@@ -1,0 +1,105 @@
+{
+  "iqr": {
+    "longitude": {
+      "lower_bound": -127.48499999999999,
+      "upper_bound": -112.32500000000002,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "latitude": {
+      "lower_bound": 28.259999999999998,
+      "upper_bound": 43.38,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "housing_median_age": {
+      "lower_bound": -10.5,
+      "upper_bound": 65.5,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "total_rooms": {
+      "lower_bound": -1102.625,
+      "upper_bound": 5698.375,
+      "count": 1287,
+      "percentage": 6.2354651162790695
+    },
+    "total_bedrooms": {
+      "lower_bound": -222.375,
+      "upper_bound": 1162.625,
+      "count": 1306,
+      "percentage": 6.327519379844962
+    },
+    "population": {
+      "lower_bound": -620.0,
+      "upper_bound": 3132.0,
+      "count": 1196,
+      "percentage": 5.794573643410852
+    },
+    "households": {
+      "lower_bound": -207.5,
+      "upper_bound": 1092.5,
+      "count": 1220,
+      "percentage": 5.910852713178294
+    },
+    "median_income": {
+      "lower_bound": -0.7063750000000004,
+      "upper_bound": 8.013024999999999,
+      "count": 681,
+      "percentage": 3.299418604651163
+    },
+    "median_house_value": {
+      "lower_bound": -98087.5,
+      "upper_bound": 482412.5,
+      "count": 1071,
+      "percentage": 5.188953488372093
+    }
+  },
+  "zscore": {
+    "longitude": {
+      "threshold": 3.0,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "latitude": {
+      "threshold": 3.0,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "housing_median_age": {
+      "threshold": 3.0,
+      "count": 0,
+      "percentage": 0.0
+    },
+    "total_rooms": {
+      "threshold": 3.0,
+      "count": 373,
+      "percentage": 1.807170542635659
+    },
+    "total_bedrooms": {
+      "threshold": 3.0,
+      "count": 375,
+      "percentage": 1.8168604651162792
+    },
+    "population": {
+      "threshold": 3.0,
+      "count": 342,
+      "percentage": 1.6569767441860463
+    },
+    "households": {
+      "threshold": 3.0,
+      "count": 363,
+      "percentage": 1.7587209302325582
+    },
+    "median_income": {
+      "threshold": 3.0,
+      "count": 345,
+      "percentage": 1.6715116279069766
+    },
+    "median_house_value": {
+      "threshold": 3.0,
+      "count": 0,
+      "percentage": 0.0
+    }
+  }
+}

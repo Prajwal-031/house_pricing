@@ -1,0 +1,127 @@
+{
+  "shape": {
+    "rows": 20640,
+    "columns": 10
+  },
+  "feature_names": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income",
+    "median_house_value",
+    "ocean_proximity"
+  ],
+  "dtypes": {
+    "longitude": "float64",
+    "latitude": "float64",
+    "housing_median_age": "float64",
+    "total_rooms": "float64",
+    "total_bedrooms": "float64",
+    "population": "float64",
+    "households": "float64",
+    "median_income": "float64",
+    "median_house_value": "float64",
+    "ocean_proximity": "object"
+  },
+  "numerical_features": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income"
+  ],
+  "categorical_features": [
+    "ocean_proximity"
+  ],
+  "missing_values": {
+    "longitude": 0,
+    "latitude": 0,
+    "housing_median_age": 0,
+    "total_rooms": 0,
+    "total_bedrooms": 207,
+    "population": 0,
+    "households": 0,
+    "median_income": 0,
+    "median_house_value": 0,
+    "ocean_proximity": 0
+  },
+  "missing_percentage": {
+    "longitude": 0.0,
+    "latitude": 0.0,
+    "housing_median_age": 0.0,
+    "total_rooms": 0.0,
+    "total_bedrooms": 1.0029,
+    "population": 0.0,
+    "households": 0.0,
+    "median_income": 0.0,
+    "median_house_value": 0.0,
+    "ocean_proximity": 0.0
+  },
+  "duplicate_records": 0,
+  "unique_values": {
+    "longitude": 844,
+    "latitude": 862,
+    "housing_median_age": 52,
+    "total_rooms": 5926,
+    "total_bedrooms": 1923,
+    "population": 3888,
+    "households": 1815,
+    "median_income": 12928,
+    "median_house_value": 3842,
+    "ocean_proximity": 5
+  },
+  "outlier_summary_iqr": {
+    "longitude": 0,
+    "latitude": 0,
+    "housing_median_age": 0,
+    "total_rooms": 1287,
+    "total_bedrooms": 1271,
+    "population": 1196,
+    "households": 1220,
+    "median_income": 681
+  },
+  "outlier_summary_zscore": {
+    "longitude": 0,
+    "latitude": 0,
+    "housing_median_age": 0,
+    "total_rooms": 373,
+    "total_bedrooms": 370,
+    "population": 342,
+    "households": 363,
+    "median_income": 345
+  },
+  "target_statistics": {
+    "count": 20640.0,
+    "mean": 206855.81690891474,
+    "std": 115395.61587441387,
+    "min": 14999.0,
+    "25%": 119600.0,
+    "50%": 179700.0,
+    "75%": 264725.0,
+    "max": 500001.0
+  },
+  "categorical_distribution": {
+    "ocean_proximity": {
+      "<1H OCEAN": 9136,
+      "INLAND": 6551,
+      "NEAR OCEAN": 2658,
+      "NEAR BAY": 2290,
+      "ISLAND": 5
+    }
+  },
+  "observations": [
+    "Dataset contains 20,640 records across 10 features.",
+    "Only 'total_bedrooms' has missing values (207 rows, 1.00%).",
+    "Duplicate records: 0.",
+    "Target 'median_house_value' ranges from $14,999 to $500,001 (mean $206,856).",
+    "Values capped at $500,001 indicate censored luxury properties representing genuine high-end market behavior.",
+    "Geographic coverage spans longitude [-124.35, -114.31] and latitude [32.54, 41.95]."
+  ]
+}

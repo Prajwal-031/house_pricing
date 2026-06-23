@@ -1,0 +1,17 @@
+,Linear Regression,KNN Regression
+MAE,"$48,321","$38,914"
+MSE,"$4,588,876,334","$3,204,117,253"
+RMSE,"$67,741","$56,605"
+R²,0.6695,0.7692
+Adjusted R²,0.6677,0.7680
+MAPE,27.52%,20.81%
+CV Stability (RMSE std),"2,181","1,758"
+Training Time,0.0404s,0.0321s
+Prediction Time,0.0042s,0.1804s
+Memory Usage,6.73 MB,6.73 MB
+Geographic Sensitivity,Global,Local
+Interpretability,High,Low
+Scalability,Excellent,Poor
+Extrapolation Ability,Yes,No
+Local Market Adaptation,Limited,Strong
+Robustness,Stable,K-sensitive
